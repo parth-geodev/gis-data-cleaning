@@ -1,0 +1,10 @@
+Issue,Rows,Action
+Exact duplicate rows,12,Removed
+Repeated segment_id (conflicting values),10,Flagged for review
+Missing speed_limit,12,Filled from road_type default
+Missing road_name,19,Marked as Unknown
+Missing direction_of_travel,11,Flagged for review
+speed_limit differs from road_type default,10,Corrected to road_type default
+z_level contradicts road_class,5,Flagged for review
+Dates in dd/mm/yyyy format,15,Converted to standard date
+"length_m zero, negative or over 5 km",9,Flagged for review

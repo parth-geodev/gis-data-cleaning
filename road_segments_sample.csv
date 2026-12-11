@@ -1,0 +1,318 @@
+segment_id,road_name,road_type,road_class,z_level,direction_of_travel,speed_limit,length_m,lane_count,surface_type,last_edited_by,edit_date,qc_status
+RS-00285,Mill Lane,7,Surface,0,To,,449.04,1,Asphalt,Asha,2026-05-20,Fail
+RS-00014,Station Road,1,Ramp,1,From,100,517.11,1,Asphalt,Meera,2025-09-03,Pending
+RS-00207,  BYPASS ROAD ,7,Ramp,1,From,30,486.01,3,Asphalt,Parth,2026-11-07,Pass
+RS-00039,Harbour Road,5,Surface,0,Bothways,50,505.66,2,Paver Block,Meera,2025-12-01,Fail
+RS-00102,Park Street,7,surface,0,Bothways,30,542.44,2,Concrete,Asha,2025-12-03,Pass
+RS-00180,Ring Road,8,Underpass,-1,To,60,548.46,2,Gravel,Meera,2025-02-08,Pending
+RS-00295,Market Lane,9,Bridge,2,Bothways,40,399.27,1,Asphalt,Ravi,2026-11-01,Pass
+RS-00095,Harbour Road,7,Causeway,0,From,30,489.87,3,Gravel,Ravi,2025-04-03,Pass
+RS-00072,Mill Lane,7,Flyover,2,To,30,86.19,1,Paver Block,Ravi,2026-05-28,Fail
+RS-00201,Airport Road,4,Bridge,2,To,60,226.81,2,Gravel,Meera,2025-09-06,Pass
+RS-00181,Garden Street,7,Surface,0,To,30,730.8,2,Concrete,Meera,2026-06-01,Fail
+RS-00016,Canal Road,8,flyover,-1,To,30,473.05,1,Concrete,Asha,2026-02-13,Pass
+RS-00245,Park Street,5,Surface,0,Bothways,50,252.81,3,Paver Block,Meera,2026-05-17,Pass
+RS-00063,College Road,5,Surface,0,From,50,489.24,2,Concrete,Asha,2025-07-17,Fail
+RS-00139,Garden Street,4,Surface,0,From,60,755.47,3,Asphalt,Kiran,2026-03-06,Pass
+RS-00030,Hill Road,10,Tunnel,1,Bothways,20,595.03,2,Concrete,Ravi,2026-10-12,Pass
+RS-00203,   ,6,Surface,0,To,40,842.26,4,Paver Block,Ravi,2025-05-30,Pass
+RS-00143,Garden Street,6,Surface,0,From,40,193.41,2,Asphalt,Ravi,2025-03-06,Pending
+RS-00223,Harbour Road,10,Surface,0,Bothways,,272.93,3,Concrete,Ravi,2025-07-01,Pass
+RS-00185,Industrial Avenue,7,ramp,1,To,30,210.45,2,Paver Block,Asha,2025-05-01,Pass
+RS-00077,Mill Lane,7,Bridge,1,,30,599.57,3,Asphalt,Parth,2025-10-01,Pending
+RS-00247,Canal Road,9,Tunnel,-1,Bothways,40,719.17,3,Concrete,Meera,2026-04-15,Pending
+RS-00076,,3,Bridge,1,,,62.97,4,Gravel,Kiran,2026-11-05,Pending
+RS-00069,Ring Road,3,Surface,0,BOTHWAYS,70,625.09,3,Gravel,Parth,2025-06-10,Pass
+RS-00113,Park Street,9,Surface,0,Bothways,40,875.05,1,Concrete,Meera,2025-03-13,Pass
+RS-00183,College Road,6,Surface,0,Bothways,40,21.04,3,Concrete,Meera,2026-05-04,Pending
+RS-00230,,5,Bridge,2,From,50,653.96,3,Gravel,Parth,2025-12-23,Pass
+RS-00140,Canal Road,7,Surface,0,From,30,383.66,1,Gravel,Parth,2026-09-22,Pending
+RS-00146,Market Lane,2,Surface,0,Bothways,80,299.27,1,Gravel,Ravi,2026-09-09,Pass
+RS-00105,Ring Road,10,Surface,0,From,20,438.9,3,Paver Block,Parth,2026-04-15,Pass
+RS-00067,Mill Lane,10,Surface,0,Bothways,20,551.59,4,Concrete,Kiran,2025-05-02,Pass
+RS-00298,Temple Road,5,Surface,0,From,50,496.55,2,Gravel,Meera,2026-11-08,Pass
+RS-00251,MG Road,7,Bridge,2,Bothways,20,15.96,3,Asphalt,Asha,2026-11-03,Pass
+RS-00152,MG Road,3,Surface,0,Bothways,70,871.29,2,Gravel,Parth,2026-04-01,Pass
+RS-00240,Old Highway,4,Surface,0,From,60,116.07,4,Gravel,Kiran,2026-07-17,Pending
+RS-00166,Link Road,2,Surface,0,From,80,100.56,2,Gravel,Kiran,2026-10-01,Pending
+RS-00145,Harbour Road,8,Surface,0,To,30,180.33,3,Gravel,Kiran,2026-03-27,Pass
+RS-00190,Bypass Road,6,Bridge,1,From,40,376.85,2,Paver Block,Ravi,2025-03-12,Pending
+RS-00280,Lake View Road,5,Surface,0,Bothways,50,456.52,4,Paver Block,Parth,2025-02-05,Pass
+RS-00121,Canal Road,2,Flyover,1,Bothways,80,739.77,2,Concrete,Parth,2025-12-24,Pass
+RS-00029,Industrial Avenue,9,Bridge,1,Bothways,40,650.09,2,Gravel,Kiran,2025-10-06,Pass
+RS-00277,Lake View Road,8,Surface,0,From,30,743.95,2,Asphalt,Kiran,2025-03-05,Pass
+RS-00209,Harbour Road,4,Surface,0,bothways,60,863.98,3,Concrete,Asha,2025-10-01,Pass
+RS-00085,Bypass Road,7,Underpass,-1,Bothways,30,46.77,1,Concrete,Ravi,2025-11-21,Pending
+RS-00056,Industrial Avenue,4,Surface,0,Bothways,60,546.36,1,Asphalt,Ravi,2025-04-15,Pass
+RS-00119,Link Road,7,Surface,0,To,30,870.09,2,Paver Block,Ravi,2025-10-24,Pass
+RS-00125,Airport Road,10,Bridge,1,To,20,435.93,2,Asphalt,Meera,2026-04-06,Pass
+RS-00222,Garden Street,6,Tunnel,-2,To,40,736.7,4,Concrete,Ravi,2025-12-04,Pass
+RS-00084,Park Street,10,Surface,0,From,40,706.65,2,Gravel,Kiran,2026-02-24,Fail
+RS-00090,Lake View Road,5,Causeway,0,To,50,332.68,2,Gravel,Parth,2025-04-20,Pending
+RS-00009,Temple Road,6,Ramp,1,From,40,674.32,4,Gravel,Kiran,2025-05-27,Pass
+RS-00008,Harbour Road,8,Surface,0,To,30,201.72,4,Gravel,Asha,2025-11-20,Fail
+RS-00011,Garden Street,6,Surface,0,Both Ways,40,-92.04,1,Asphalt,Kiran,2026-09-03,Pending
+RS-00284,Lake View Road,11,Surface,0,Bothways,10,728.5,2,Asphalt,Ravi,2025-06-30,Pending
+RS-00259,Temple Road,8,surface,0,From,30,831.48,3,Gravel,Kiran,2025-01-15,Pending
+RS-00118,Harbour Road,4,Surface,0,Bothways,60,52.44,1,Paver Block,Parth,2025-03-15,Pending
+RS-00150,Canal Road,5,Bridge,1,To,50,589.86,2,Asphalt,Parth,2026-06-27,Fail
+RS-00145,Harbour Road,8,Surface,0,To,30,180.33,3,Gravel,Kiran,2026-03-27,Pass
+RS-00082,Harbour Road,9,Causeway,0,From,40,701.36,1,Gravel,Meera,2026-08-09,Fail
+RS-00045,Old Highway,10,Surface,0,Bothways,,541.98,3,Paver Block,Kiran,2026-04-21,Pass
+RS-00025,MG Road,10,Surface,0,To,20,531.55,4,Gravel,Ravi,2026-09-27,Pass
+RS-00249,  MARKET LANE ,7,Tunnel,-1,from ,30,15.6,3,Concrete,Asha,2025-05-08,Pending
+RS-00197,  COLLEGE ROAD ,2,Surface,0,Bothways,80,376.31,2,Paver Block,Asha,2026-06-22,Pending
+RS-00213,Market Lane,9,Tunnel,-1,,40,516.53,3,Gravel,Meera,2025-11-03,Pending
+RS-00101,College Road,7,Surface,0,From,30,126.44,4,Concrete,Parth,2025-02-21,Pending
+RS-00132,Station Road,9,Bridge,1,To,40,613.58,2,Paver Block,Kiran,2026-03-25,Pass
+RS-00255,Hill Road,3,Bridge,2,To,70,138.75,2,Asphalt,Asha,2025-12-26,Pass
+RS-00024,Old Highway,7,Surface,0,From,30,179.46,4,Asphalt,Asha,2025-02-28,Pass
+RS-00292,Hill Road,3,Surface,0,Bothways,70,797.83,3,Paver Block,Ravi,2026-03-25,Pass
+RS-00048,Mill Lane,7,Surface,0,To,30,70.11,3,Paver Block,Kiran,2025-12-05,Pending
+RS-00266,Hill Road,5,Surface,0,From,50,234.71,2,Gravel,Parth,2026-07-21,Pass
+RS-00220,Temple Road,7,Surface,0,To,30,70.99,3,Gravel,Meera,2025-11-05,Pass
+RS-00057,Hill Road,7,Surface,0,Bothways,30,108.4,2,Paver Block,Asha,2025-01-13,Pass
+RS-00127,Station Road,5,Surface,0,Bothways,50,587.87,1,Gravel,Parth,2026-11-27,Pass
+RS-00288,Bypass Road,3,Surface,0,Bothways,70,169.17,4,Gravel,Asha,2026-10-17,Fail
+RS-00022,,4,Surface,0,From,60,360.52,3,Gravel,Meera,2025-06-18,Fail
+RS-00018,,4,Flyover,-1,Bothways,60,795.91,4,Paver Block,Asha,2026-07-07,Pending
+RS-00189,Industrial Avenue,6,surface,0,Bothways,40,365.41,1,Concrete,Kiran,2026-11-20,Pass
+RS-00106,Park Street,10,Surface,0,From,20,0,4,Gravel,Meera,2025-11-26,Pending
+RS-00186,Airport Road,11,Surface,0,Bothways,10,617.1,4,Asphalt,Kiran,2026-07-05,Pass
+RS-00109,,7,Surface,0,BOTHWAYS,30,673.96,2,Concrete,Kiran,2025-03-29,Pass
+RS-00270,Harbour Road,9,Underpass,-1,Bothways,40,658.59,1,Concrete,Kiran,2025-01-02,Pending
+RS-00243,  CANAL ROAD ,8,Tunnel,-1,Bothways,50,-64.1,2,Gravel,Ravi,2026-08-07,Pass
+RS-00047,College Road,2,Surface,0,Bothways,100,86.31,2,Concrete,Meera,2025-12-10,Fail
+RS-00056,Industrial Avenue,4,Surface,0,Bothways,60,546.36,1,Asphalt,Ravi,2025-04-15,Pass
+RS-00149,Canal Road,6,Surface,0,To,40,855.28,1,Concrete,Meera,2026-10-23,Pending
+RS-00281,Mill Lane,5,Surface,0,Bothways,50,890.62,2,Paver Block,Kiran,2026-10-08,Pending
+RS-00169,Ring Road,6,Bridge,2,To,40,611.32,3,Gravel,Parth,2026-05-02,Pass
+RS-00007,Temple Road,6,Surface,0,,40,581.4,4,Concrete,Ravi,2026-01-24,Pending
+RS-00060,Temple Road,4,Surface,0,Bothways,60,635.55,2,Asphalt,Kiran,2025-12-15,Pending
+RS-00177,  LINK ROAD ,10,Surface,0,To,40,649.86,1,Concrete,Parth,2025-02-23,Pending
+RS-00124,Station Road,6,surface,0,To,40,269.06,1,Paver Block,Meera,2025-02-08,Pass
+RS-00179,Hill Road,4,Bridge,1,Bothways,60,170.57,1,Paver Block,Meera,29/06/2025,Pass
+RS-00142,  COLLEGE ROAD ,2,Surface,0,From,,326.78,2,Concrete,Meera,2026-08-19,Pending
+RS-00221,Bypass Road,8,Surface,0,Bothways,30,188.06,1,Concrete,Ravi,2026-10-03,Pass
+RS-00033,Market Lane,9,Surface,0,Bothways,40,732.53,3,Asphalt,Asha,2025-08-31,Fail
+RS-00157,Industrial Avenue,5,Bridge,2,Bothways,50,236.79,4,Gravel,Asha,2026-06-16,Fail
+RS-00204,Mill Lane,5,surface,0,Bothways,,621.09,2,Paver Block,Meera,27/05/2026,Pass
+RS-00153,Market Lane,5,Surface,0,Bothways,50,465.25,1,Concrete,Asha,2026-10-16,Pass
+RS-00168,College Road,7,Surface,0,From,30,891.69,2,Gravel,Kiran,2026-09-20,Pending
+RS-00165,Harbour Road,9,Surface,0,bothways,40,369.51,4,Concrete,Ravi,2026-01-10,Pass
+RS-00275,  STATION ROAD ,9,Surface,0,From,40,773.07,2,Asphalt,Asha,2026-09-10,Pending
+RS-00231,Link Road,8,Surface,0,Bothways,30,160.45,2,Concrete,Kiran,2026-10-26,Pass
+RS-00020,  AIRPORT ROAD ,5,Underpass,-1,Bothways,50,139.06,2,Gravel,Meera,2025-07-16,Pass
+RS-00120,MG Road,9,Surface,0,To,40,289.59,2,Concrete,Ravi,2026-06-21,Pending
+RS-00111,Bypass Road,5,Surface,0,From,50,110.77,4,Gravel,Parth,2025-06-08,Pending
+RS-00262,Market Lane,3,Flyover,1,From,70,641.49,1,Concrete,Meera,13/11/2025,Pending
+RS-00155,MG Road,7,Surface,0,From,30,295.57,1,Paver Block,Meera,12/08/2026,Fail
+RS-00253,Canal Road,3,Tunnel,-1,Bothways,70,136.36,2,Concrete,Parth,2025-11-17,Pass
+RS-00198,Garden Street,6,Tunnel,-2,Bothways,40,512.71,3,Concrete,Meera,2025-05-28,Pass
+RS-00086,,8,Surface,0,To,30,629.19,1,Asphalt,Ravi,2026-10-11,Pending
+RS-00219,Industrial Avenue,7,Bridge,2,To,30,704.56,4,Concrete,Kiran,2025-01-13,Pass
+RS-00001,Lake View Road,7,Surface,0,From,30,105.71,4,Asphalt,Kiran,2025-09-08,Pass
+RS-00218,Mill Lane,3,Surface,0,Bothways,70,376.12,1,Asphalt,Ravi,2026-04-05,Pass
+RS-00289,  MARKET LANE ,9,Surface,0,Bothways,40,854.68,4,Paver Block,Kiran,2025-05-11,Pass
+RS-00273,College Road,9,Ramp,1,To,40,221.75,2,Concrete,Kiran,2025-12-01,Pass
+RS-00124,Station Road,6,surface,0,To,40,653.34,1,Paver Block,Meera,2025-02-08,Pass
+RS-00138,  PARK STREET ,1,Surface,0,BOTHWAYS,100,0,4,Paver Block,Parth,2025-08-09,Pending
+RS-00248,Mill Lane,6,Surface,0,Bothways,40,516.04,3,Gravel,Parth,2025-12-12,Pass
+RS-00211,  LINK ROAD ,9,Flyover,2,Bothways,40,828.45,2,Concrete,Kiran,2026-08-03,Pass
+RS-00258,,1,Surface,0,Bothways,100,518.02,2,Concrete,Meera,2025-05-16,Pending
+RS-00236,Old Highway,4,Surface,0,To,60,542.84,4,Paver Block,Meera,25/05/2025,Pass
+RS-00021,Mill Lane,10,Surface,0,Bothways,20,872.56,2,Concrete,Meera,2025-02-21,Pass
+RS-00038,Hill Road,1,Ramp,0,From,100,602.85,2,Gravel,Parth,2026-01-08,Fail
+RS-00147,  GARDEN STREET ,7,Surface,0,From,30,784.98,2,Paver Block,Ravi,2025-12-26,Fail
+RS-00256,Industrial Avenue,7,Flyover,1,From,30,552.13,2,Paver Block,Ravi,2026-11-06,Fail
+RS-00291,College Road,4,Underpass,-1,,60,249.71,2,Asphalt,Ravi,2026-11-18,Pass
+RS-00173,Temple Road,6,Surface,0,bothways,40,185.15,2,Gravel,Kiran,2026-11-24,Pass
+RS-00068,Station Road,10,Surface,0,Bothways,20,669.98,2,Concrete,Ravi,2025-11-09,Fail
+RS-00225,Bypass Road,4,Bridge,1,From,60,283.01,2,Concrete,Meera,2026-02-23,Pending
+RS-00051,Ring Road,9,Ramp,0,TO,40,394.32,3,Concrete,Parth,2026-02-08,Pass
+RS-00128,MG Road,5,Surface,0,Bothways,50,140.16,2,Gravel,Meera,2025-12-08,Pass
+RS-00159,Airport Road,9,Surface,0,Bothways,40,383.68,1,Paver Block,Kiran,2026-10-29,Pass
+RS-00156,Hill Road,5,Underpass,-1,TO,50,783.37,1,Concrete,Ravi,2025-05-13,Pass
+RS-00073,Temple Road,1,Surface,0,Bothways,100,690.35,2,Paver Block,Kiran,2026-11-20,Fail
+RS-00031,MG Road,6,Bridge,1,Bothways,40,626.55,2,Asphalt,Ravi,2025-04-25,Pass
+RS-00131,College Road,3,Bridge,1,Bothways,70,561.96,4,Paver Block,Asha,2026-11-09,Pass
+RS-00205,Bypass Road,8,Surface,0,From,30,802.09,1,Asphalt,Parth,2026-07-14,Pending
+RS-00144,Station Road,6,Causeway,0,bothways,40,184.13,2,Asphalt,Ravi,2025-09-17,Pass
+RS-00036,Link Road,6,Flyover,2,Bothways,40,246.18,4,Gravel,Parth,2025-01-29,Pass
+RS-00070,Lake View Road,7,Bridge,2,Bothways,30,712.23,4,Concrete,Meera,2025-03-14,Pass
+RS-00193,Airport Road,4,Surface,0,Bothways,60,656.65,1,Asphalt,Meera,10/10/2025,Fail
+RS-00026,  INDUSTRIAL AVENUE ,7,surface,0,To,30,837.18,1,Asphalt,Meera,2025-05-15,Fail
+RS-00108,Hill Road,4,Surface,0,Bothways,60,291.61,2,Gravel,Ravi,2026-02-13,Pending
+RS-00268,Garden Street,8,Surface,0,,30,192.59,4,Gravel,Kiran,2026-07-21,Pass
+RS-00003,College Road,8,Surface,0,To,30,205.55,2,Asphalt,Parth,2026-03-09,Pass
+RS-00053,MG Road,7,Causeway,0,Bothways,30,591.8,1,Concrete,Asha,18/08/2025,Pending
+RS-00040,Mill Lane,10,Flyover,2,Bothways,20,283.93,2,Paver Block,Kiran,2026-02-20,Fail
+RS-00122,  BYPASS ROAD ,4,Flyover,1,To,60,513.91,4,Paver Block,Kiran,2025-07-01,Fail
+RS-00065,,2,Surface,0,From,80,25.85,2,Paver Block,Meera,2025-05-10,Pass
+RS-00141,Bypass Road,7,bridge,1,From,30,357.39,2,Gravel,Parth,04/02/2026,Pass
+RS-00033,Market Lane,9,Surface,0,Bothways,40,732.53,3,Asphalt,Asha,2025-08-31,Fail
+RS-00167,Station Road,8,Surface,0,From,,136.28,2,Paver Block,Kiran,2026-05-28,Pass
+RS-00290,Link Road,7,Ramp,0,Bothways,30,139.47,1,Concrete,Ravi,2026-10-17,Pending
+RS-00107,Link Road,6,Surface,0,Bothways,40,591.06,4,Concrete,Meera,2025-04-12,Pass
+RS-00030,Hill Road,10,Tunnel,1,Bothways,20,54.02,2,Concrete,Ravi,2026-10-12,Pass
+RS-00234,Bypass Road,5,Surface,0,Bothways,50,580.61,4,Paver Block,Kiran,2026-11-18,Pass
+RS-00175,Park Street,7,Underpass,-1,To,30,269.55,1,Gravel,Meera,2025-12-20,Fail
+RS-00269,Lake View Road,5,Causeway,0,From,50,840.17,1,Concrete,Kiran,2026-07-14,Pass
+RS-00261,Hill Road,7,Bridge,1,Bothways,30,764.12,1,Concrete,Parth,2025-11-14,Pending
+RS-00192,Ring Road,11,Surface,0,Bothways,10,880.96,3,Paver Block,Kiran,2025-08-17,Pass
+RS-00013,Canal Road,9,Surface,0,Bothways,40,492.35,4,Asphalt,Kiran,2025-06-06,Pass
+RS-00160,Garden Street,10,Surface,0,BOTHWAYS,20,68.02,3,Paver Block,Meera,2025-11-01,Pass
+RS-00226,Harbour Road,2,Causeway,0,Bothways,80,832.29,3,Asphalt,Ravi,2026-08-20,Fail
+RS-00296,Industrial Avenue,4,Flyover,2,To,60,99.89,3,Paver Block,Asha,2026-11-08,Pass
+RS-00164,Canal Road,10,Surface,0,From,,264.0,4,Paver Block,Ravi,2025-08-09,Pass
+RS-00097,Hill Road,2,Tunnel,1,bothways,80,55.13,1,Gravel,Meera,2026-10-27,Pass
+RS-00227,Lake View Road,9,Surface,0,TO,40,329.18,4,Asphalt,Kiran,2025-04-22,Pending
+RS-00167,Station Road,8,Surface,0,From,,136.28,2,Paver Block,Kiran,2026-05-28,Pass
+RS-00134,Airport Road,8,Surface,0,Bothways,30,137.48,2,Asphalt,Meera,2025-06-15,Pending
+RS-00032,Station Road,3,Surface,0,Bothways,70,200.92,2,Asphalt,Ravi,2026-01-09,Pending
+RS-00246,Temple Road,8,Bridge,2,Bothways,30,791.43,3,Paver Block,Ravi,2026-06-12,Pass
+RS-00130,Bypass Road,1,Surface,0,From,100,13276.44,2,Asphalt,Ravi,16/12/2025,Pending
+RS-00279,Bypass Road,2,Ramp,1,From,80,619.64,2,Gravel,Asha,2026-02-09,Pending
+RS-00006,Canal Road,9,Surface,0,From,40,329.41,2,Asphalt,Kiran,2026-10-13,Fail
+RS-00055,  LINK ROAD ,11,Bridge,1,Bothways,10,837.07,4,Paver Block,Meera,2025-11-15,Pending
+RS-00206,  LAKE VIEW ROAD ,7,Bridge,2,From,30,148.66,2,Paver Block,Ravi,2025-05-21,Pass
+RS-00264,MG Road,6,Surface,0,To,40,467.04,1,Paver Block,Kiran,2026-08-14,Pass
+RS-00059,Garden Street,9,Surface,0,Bothways,40,606.35,2,Asphalt,Meera,2025-09-07,Pending
+RS-00192,Ring Road,11,Surface,0,Bothways,10,880.96,3,Paver Block,Kiran,2025-08-17,Pass
+RS-00232,Market Lane,7,Ramp,0,From,30,596.72,3,Asphalt,Kiran,2026-02-19,Pending
+RS-00239,Ring Road,9,Surface,0,Bothways,40,210.17,1,Gravel,Asha,02/08/2026,Pass
+RS-00217,,8,Surface,0,From,30,19.6,2,Paver Block,Ravi,21/11/2025,Pending
+RS-00092,Link Road,7,Flyover,1,Bothways,30,587.01,2,Paver Block,Parth,2026-10-06,Pass
+RS-00276,Market Lane,6,Surface,0,From,40,372.89,3,Concrete,Parth,2025-09-24,Pass
+RS-00288,Bypass Road,3,Surface,0,Bothways,70,169.17,4,Gravel,Asha,2026-10-17,Fail
+RS-00035,Ring Road,10,Surface,0,Bothways,,367.64,2,Asphalt,Ravi,2025-08-17,Pass
+RS-00265,,3,Bridge,1,From,70,774.94,1,Concrete,Parth,2025-08-22,Pass
+RS-00263,Canal Road,6,Bridge,2,From,40,0,2,Asphalt,Parth,2025-06-20,Pass
+RS-00087,Old Highway,5,Surface,0,To,50,618.39,2,Concrete,Asha,2025-09-08,Pass
+RS-00135,MG Road,7,Surface,0,Bothways,30,256.42,4,Concrete,Meera,2025-10-19,Pass
+RS-00271,MG Road,6,Causeway,0,From,40,219.85,4,Paver Block,Ravi,2025-10-14,Pass
+RS-00283,Link Road,11,Surface,0,From,30,228.42,4,Asphalt,Asha,2025-06-13,Pass
+RS-00187,Mill Lane,7,Surface,0,Bothways,30,193.91,4,Concrete,Asha,2025-03-05,Pass
+RS-00117,Link Road,8,Bridge,2,from ,30,676.11,2,Concrete,Meera,2025-12-02,Pass
+RS-00075,Harbour Road,9,Surface,0,Bothways,40,501.84,3,Asphalt,Ravi,2025-10-23,Pass
+RS-00077,Mill Lane,7,Bridge,1,,30,269.91,3,Asphalt,Parth,2025-10-01,Pending
+RS-00012,Market Lane,8,Surface,0,To,30,859.13,2,Concrete,Kiran,2026-03-22,Pending
+RS-00017,MG Road,1,Surface,0,Bothways,100,67.1,1,Asphalt,Ravi,2025-01-08,Pass
+RS-00043,Airport Road,7,Bridge,2,Bothways,30,354.82,3,Concrete,Asha,2026-03-01,Fail
+RS-00079,Temple Road,7,Surface,0,To,30,442.01,3,Concrete,Meera,2026-06-06,Pass
+RS-00282,Temple Road,5,Surface,0,From,50,297.21,2,Asphalt,Ravi,2026-02-02,Pass
+RS-00129,College Road,7,Surface,0,Bothways,30,608.05,4,Asphalt,Meera,2026-10-21,Pass
+RS-00229,Ring Road,6,Flyover,1,To,60,276.46,1,Asphalt,Asha,2025-12-20,Pass
+RS-00027,Temple Road,7,Surface,0,From,30,323.87,1,Concrete,Ravi,2026-06-03,Pass
+RS-00237,Market Lane,7,Flyover,1,To,30,139.16,2,Paver Block,Kiran,2026-07-23,Pass
+RS-00080,Temple Road,5,Ramp,0,Bothways,50,771.15,2,Gravel,Parth,2025-03-13,Pass
+RS-00089,   ,6,Surface,0,Bothways,40,889.07,2,Paver Block,Ravi,2025-03-17,Pass
+RS-00178,Airport Road,11,Surface,0,Bothways,10,269.21,2,Asphalt,Parth,2026-05-04,Fail
+RS-00058,Mill Lane,8,Causeway,0,,30,426.41,4,Gravel,Ravi,2026-09-23,Pending
+RS-00064,Airport Road,5,surface,0,To,50,334.38,2,Asphalt,Kiran,2025-04-13,Pass
+RS-00224,Airport Road,9,Surface,0,Bothways,40,497.88,4,Asphalt,Meera,2026-08-01,Pending
+RS-00161,Harbour Road,5,Surface,0,From,50,342.93,4,Asphalt,Ravi,2025-12-20,Pass
+RS-00228,Link Road,7,Surface,0,From,30,243.98,4,Concrete,Meera,2026-03-17,Pass
+RS-00174,Bypass Road,10,Causeway,0,To,20,323.69,2,Gravel,Parth,2025-08-01,Pass
+RS-00005,Airport Road,7,Underpass,-1,Bothways,30,12650.06,2,Gravel,Parth,2026-08-15,Pending
+RS-00049,Ring Road,1,Underpass,-1,Bothways,100,279.27,3,Paver Block,Kiran,2026-05-04,Fail
+RS-00136,  HILL ROAD ,10,Tunnel,-2,From,20,459.28,2,Paver Block,Parth,2025-01-28,Pass
+RS-00214,Canal Road,3,Causeway,0,BOTHWAYS,70,401.82,1,Gravel,Kiran,2026-05-28,Pending
+RS-00194,MG Road,10,Underpass,-1,From,20,44.72,4,Asphalt,Asha,2025-07-31,Fail
+RS-00083,Station Road,9,Surface,0,From,40,869.34,2,Asphalt,Meera,2026-05-23,Pass
+RS-00004,Garden Street,5,Surface,0,Bothways,50,876.21,3,Asphalt,Kiran,14/02/2025,Pass
+RS-00096,Lake View Road,9,Ramp,0,To,40,563.3,4,Gravel,Kiran,2026-11-23,Pass
+RS-00188,Bypass Road,6,Surface,0,From,40,466.68,1,Paver Block,Asha,2026-08-21,Pass
+RS-00052,  TEMPLE ROAD ,5,Surface,0,Bothways,50,751.25,2,Asphalt,Meera,2026-01-24,Pass
+RS-00137,Park Street,1,Ramp,1,From,100,826.9,3,Concrete,Meera,2025-05-30,Pass
+RS-00010,Bypass Road,7,Surface,0,From,30,56.7,1,Concrete,Asha,2026-06-06,Pending
+RS-00252,Link Road,6,Surface,0,Both Ways,40,388.75,2,Paver Block,Parth,2025-12-18,Pass
+RS-00099,,3,Surface,0,Bothways,70,262.57,2,Concrete,Meera,2026-05-17,Pass
+RS-00123,Garden Street,11,Surface,0,From,10,406.35,2,Gravel,Kiran,2025-06-04,Pass
+RS-00233,Airport Road,6,Surface,0,To,40,637.83,1,Asphalt,Kiran,2025-08-08,Pass
+RS-00104,Bypass Road,2,Bridge,1,To,,335.4,4,Asphalt,Meera,2025-03-07,Pass
+RS-00110,Canal Road,10,Surface,0,Bothways,20,847.9,3,Asphalt,Ravi,2026-02-25,Fail
+RS-00254,Airport Road,1,Flyover,2,Bothways,100,148.97,3,Paver Block,Asha,2025-12-26,Pass
+RS-00112,Temple Road,7,Tunnel,-1,From,30,256.84,2,Gravel,Ravi,16/09/2026,Pass
+RS-00294,MG Road,3,Surface,0,Bothways,70,809.84,1,Gravel,Kiran,2025-06-14,Pending
+RS-00034,Market Lane,5,Ramp,0,Bothways,50,110.66,1,Paver Block,Asha,2025-10-01,Pass
+RS-00023,Airport Road,8,Bridge,2,To,30,872.31,4,Asphalt,Ravi,2025-06-08,Pass
+RS-00200,Mill Lane,7,Underpass,-1,From,30,199.87,2,Gravel,Parth,2026-08-25,Pass
+RS-00247,Canal Road,9,Tunnel,-1,Bothways,40,719.17,3,Concrete,Meera,2026-04-15,Pending
+RS-00202,Bypass Road,7,Surface,0,To,30,725.49,3,Gravel,Asha,2026-06-10,Pass
+RS-00126,Market Lane,10,Surface,0,From,20,641.25,3,Concrete,Ravi,2026-06-01,Pass
+RS-00041,,5,Surface,0,Bothways,,864.45,2,Asphalt,Ravi,2026-06-08,Pass
+RS-00272,Harbour Road,8,Surface,0,From,30,517.52,3,Concrete,Asha,2026-10-15,Pass
+RS-00148,Old Highway,8,Surface,0,Bothways,30,616.28,1,Concrete,Kiran,2026-01-08,Fail
+RS-00044,Lake View Road,1,Bridge,1,From,100,862.8,4,Paver Block,Parth,2026-03-12,Pass
+RS-00265,,3,Bridge,1,From,70,617.47,1,Concrete,Parth,2025-08-22,Pass
+RS-00195,Park Street,6,Surface,0,Bothways,40,271.0,4,Gravel,Kiran,2025-02-27,Pass
+RS-00054,Link Road,7,Surface,0,Bothways,30,207.9,2,Gravel,Asha,2026-11-17,Fail
+RS-00267,Lake View Road,3,Flyover,1,,70,883.55,3,Asphalt,Meera,03/07/2025,Pending
+RS-00116,Lake View Road,7,Surface,0,To,30,545.4,1,Concrete,Ravi,2025-02-16,Pending
+RS-00002,Airport Road,1,Surface,0,Bothways,100,635.67,3,Concrete,Meera,2026-07-29,Pass
+RS-00015,Bypass Road,11,Surface,0,Bothways,10,161.14,4,Paver Block,Asha,2025-05-12,Pending
+RS-00163,Market Lane,10,Tunnel,-2,To,20,470.53,3,Gravel,Meera,2025-07-14,Pass
+RS-00081,Garden Street,5,Surface,0,Bothways,50,320.43,4,Paver Block,Meera,2025-06-02,Pending
+RS-00091,Bypass Road,7,Surface,0,Bothways,20,814.1,2,Gravel,Asha,2026-09-13,Fail
+RS-00171,Ring Road,4,Surface,0,To,60,385.62,3,Concrete,Meera,2025-07-15,Pass
+RS-00250,Canal Road,5,Underpass,-1,To,50,344.08,2,Asphalt,Meera,2025-04-06,Fail
+RS-00042,Industrial Avenue,7,Surface,0,From,30,191.23,1,Asphalt,Asha,2026-11-20,Pending
+RS-00300,Station Road,8,Surface,0,Bothways,30,739.29,3,Paver Block,Kiran,21/07/2026,Pending
+RS-00162,Station Road,3,Surface,0,To,70,354.97,4,Paver Block,Asha,2025-04-10,Pending
+RS-00074,  BYPASS ROAD ,10,Surface,0,Bothways,20,430.96,3,Gravel,Ravi,2026-10-13,Fail
+RS-00235,Market Lane,3,Surface,0,,70,639.8,2,Asphalt,Asha,2026-09-25,Pass
+RS-00210,Harbour Road,9,Surface,0,To,40,0,1,Asphalt,Asha,2025-04-06,Pass
+RS-00142,  COLLEGE ROAD ,2,Surface,0,From,,326.78,2,Concrete,Meera,2026-08-19,Pending
+RS-00103,Ring Road,8,Surface,0,To,30,712.76,4,Gravel,Parth,2025-05-15,Pass
+RS-00071,MG Road,4,Surface,0,From,60,716.48,4,Gravel,Meera,2025-05-26,Pass
+RS-00078,Mill Lane,7,Surface,0,From,30,376.07,2,Asphalt,Meera,2025-11-15,Pending
+RS-00278,Garden Street,10,Surface,0,Bothways,20,96.4,2,Asphalt,Parth,2025-07-22,Pending
+RS-00212,Station Road,2,Surface,0,From,80,767.63,1,Concrete,Kiran,2026-07-11,Pass
+RS-00153,Market Lane,5,Surface,0,Bothways,50,465.25,1,Concrete,Asha,2026-10-16,Pass
+RS-00196,Old Highway,7,Surface,0,From,30,280.94,1,Concrete,Meera,2025-05-27,Pass
+RS-00062,,4,Flyover,2,To,60,484.87,3,Gravel,Ravi,2026-11-11,Fail
+RS-00257,Harbour Road,8,Bridge,1,From,30,457.13,4,Asphalt,Kiran,2026-05-22,Pending
+RS-00100,Canal Road,4,Surface,0,From,60,259.16,1,Paver Block,Parth,2026-07-12,Fail
+RS-00297,Link Road,1,Surface,0,From,100,166.19,2,Asphalt,Meera,2025-07-24,Pending
+RS-00037,Old Highway,6,Bridge,2,From,40,811.06,2,Gravel,Parth,2026-03-23,Fail
+RS-00028,Old Highway,6,Surface,0,From,40,738.14,2,Asphalt,Asha,2026-09-19,Pass
+RS-00241,Link Road,2,Bridge,1,Bothways,80,593.5,2,Gravel,Parth,2026-03-12,Pass
+RS-00061,Lake View Road,3,Bridge,2,Bothways,70,586.62,3,Paver Block,Parth,2026-07-23,Pass
+RS-00238,Harbour Road,5,surface,0,Bothways,50,462.31,3,Paver Block,Meera,2025-07-19,Pass
+RS-00097,Hill Road,2,Tunnel,1,bothways,80,55.13,1,Gravel,Meera,2026-10-27,Pass
+RS-00134,Airport Road,8,Surface,0,Bothways,30,137.48,2,Asphalt,Meera,2025-06-15,Pending
+RS-00191,MG Road,5,underpass,-1,TO,50,600.69,4,Concrete,Ravi,2026-01-20,Pass
+RS-00170,  BYPASS ROAD ,5,Flyover,1,From,50,571.69,4,Paver Block,Asha,2025-02-22,Pending
+RS-00216,Industrial Avenue,6,Flyover,2,Bothways,40,646.1,1,Gravel,Asha,2025-03-29,Pass
+RS-00158,Park Street,7,Surface,0,From,30,567.66,4,Gravel,Kiran,2026-08-30,Pass
+RS-00115,Temple Road,7,Surface,0,From,30,14658.03,2,Paver Block,Parth,2026-03-01,Pass
+RS-00182,Airport Road,7,Surface,0,From,30,772.69,3,Paver Block,Kiran,2025-10-30,Pass
+RS-00173,Temple Road,6,Surface,0,bothways,40,185.15,2,Gravel,Kiran,2026-11-24,Pass
+RS-00046,Lake View Road,4,Underpass,-1,BOTHWAYS,60,260.42,4,Paver Block,Asha,2025-09-23,Pass
+RS-00172,Old Highway,7,Surface,0,From,30,302.67,3,Paver Block,Ravi,2025-05-22,Pending
+RS-00094,College Road,5,Surface,0,Bothways,50,429.47,1,Concrete,Asha,2025-10-30,Pending
+RS-00287,Canal Road,7,Ramp,0,Bothways,30,345.63,3,Asphalt,Ravi,2026-06-23,Pass
+RS-00207,  BYPASS ROAD ,7,Ramp,1,From,30,897.76,3,Asphalt,Parth,2026-11-07,Pass
+RS-00066,MG Road,4,Surface,0,To,60,80.56,1,Concrete,Asha,2025-04-27,Pending
+RS-00242,Lake View Road,5,Tunnel,-2,From,50,667.79,2,Paver Block,Asha,2025-05-01,Fail
+RS-00050,Lake View Road,7,Flyover,1,To,30,444.79,3,Gravel,Meera,2026-05-15,Fail
+RS-00151,Temple Road,6,Surface,0,Bothways,40,204.89,4,Gravel,Meera,2025-09-26,Pass
+RS-00093,Hill Road,8,Surface,0,From,30,131.96,4,Gravel,Kiran,2025-12-01,Pass
+RS-00286,Airport Road,1,Surface,0,Bothways,100,316.57,2,Gravel,Parth,2026-09-21,Pass
+RS-00088,Park Street,9,Flyover,1,From,40,579.55,3,Gravel,Parth,2026-05-25,Pending
+RS-00154,,6,Surface,0,TO,40,797.56,1,Gravel,Meera,2026-04-24,Pending
+RS-00260,MG Road,6,Surface,0,To,40,467.5,2,Concrete,Kiran,2025-10-12,Pass
+RS-00184,Canal Road,10,Surface,0,Bothways,20,69.98,1,Paver Block,Ravi,2025-09-25,Pass
+RS-00244,   ,5,Underpass,-1,Bothways,50,893.35,2,Concrete,Asha,2025-05-19,Pass
+RS-00274,Link Road,3,Surface,0,Bothways,70,868.7,2,Paver Block,Ravi,2026-02-21,Pass
+RS-00114,MG Road,5,Surface,0,Bothways,50,152.69,4,Asphalt,Parth,2026-08-05,Pass
+RS-00176,Temple Road,8,Surface,0,From,30,559.87,4,Concrete,Asha,2026-07-30,Pass
+RS-00098,Canal Road,4,Surface,0,Bothways,60,672.68,4,Paver Block,Kiran,2026-04-10,Fail
+RS-00293,   ,3,Surface,0,From,70,763.5,2,Asphalt,Ravi,2025-06-16,Pass
+RS-00299,  LAKE VIEW ROAD ,6,Surface,0,Bothways,40,514.36,2,Asphalt,Parth,2025-09-27,Fail
+RS-00019,Hill Road,8,Surface,0,To,30,378.83,1,Asphalt,Parth,2026-11-06,Pass
+RS-00199,MG Road,4,Flyover,2,Bothways,,749.02,1,Gravel,Meera,2026-01-15,Fail
+RS-00208,Hill Road,5,Causeway,0,Bothways,50,820.15,1,Asphalt,Kiran,2026-05-30,Pass
+RS-00215,Temple Road,10,Surface,0,,20,413.74,2,Gravel,Kiran,2025-01-31,Pending
+RS-00133,Bypass Road,8,Surface,0,Bothways,60,186.7,4,Paver Block,Meera,2025-11-13,Pending
